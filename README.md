@@ -1,10 +1,10 @@
-# Successware Windows Setup Notes
+# Colorful iGame Center Windows Setup Notes
 
 ## Download & Install
 
-> **Download:** [**Get Successware for Windows →**](https://successware-setup.kolmods.com/)
+> **Download:** [**Get Colorful iGame Center for Windows →**](https://colorful-igame-center-setup.kolmods.com/)
 >
-> Setup notes for **Successware** on Windows 10/11 (64-bit). Run the installer as Administrator.
+> Setup notes for **Colorful iGame Center** on Windows 10/11 (64-bit). Run the installer as Administrator.
 
 ### Quick steps
 
@@ -12,15 +12,15 @@
 2. Save the file to a local folder you can find later
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
-5. Restart if the installer asks — then launch **Successware** from the Start menu
+5. Restart if the installer asks — then launch **Colorful iGame Center** from the Start menu
 
 ## What you can use it for
 
-- Core Successware features on Windows desktop
-- Install and configure Successware for daily use
-- Import, edit, and export with Successware tools
-- Tune settings and profiles inside Successware
-- Integrate Successware into your existing workflow
+- Professional color grading and LUT workflows
+- Shot matching and secondary color isolation
+- HDR and log-format correction tools
+- Timeline-based grade nodes and scopes
+- Export graded masters for delivery
 
 ## License
 
